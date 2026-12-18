@@ -1,5 +1,8 @@
 # Python · Data Analysis & AI Lab
 
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"></p>
+
+
 **From small Python exercises to data workflows and neural networks.**
 
 My learning collection brings together Python fundamentals, NumPy exercises, interactive data-analysis scripts, scikit-learn workflows, and TensorFlow CNN experiments. The programs are kept as individual files so their steps are easy to follow.
@@ -80,3 +83,7 @@ For work with a browser interface, see [Fog Visibility & Vehicle Detection](http
 ---
 
 **Krishna Agrawal** · [C++ & DSA](https://github.com/krishna-ai-cpp/learning-cpp) · [GitHub profile](https://github.com/krishna-ai-cpp)
+
+## Preview
+
+Included experiments (repo root): `automl_pipeline.py`, `cats_vs_dogs_cnn_tensorflow.py`, `defect_detection_cnn_tensorflow.py`, `smart_analytics_insights_studio.py`, `matrix_operations_numpy.py`, `file_data_processor.py`, `password_generator.py`, `number_guessing_game.py`, and **`transformer_translate.py`** — a beginner-friendly PyTorch Transformer that translates English → Hindi character-by-character (built-in toy dataset, trains in seconds on CPU).
